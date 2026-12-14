@@ -9,3 +9,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Salidas de Manim (se regeneran al renderizar)
+media/
